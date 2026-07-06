@@ -1,0 +1,6 @@
+{
+  "name": "Deen - Islamic Companion & Quran",
+  "description": "An offline-capable, fast, and feature-rich Islamic companion app in Bangla and English containing the Holy Quran (with pronunciation, translation, and tafsir), prayer times calculator for Bangladesh, Qibla compass, dynamic Tasbih counter, Hadith, Duas, and a dark mode interface.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

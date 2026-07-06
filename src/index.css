@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-arabic: "Amiri", "Noto Naskh Arabic", serif;
+  --font-serif: "Amiri", "Noto Naskh Arabic", serif;
+  
+  --animate-spin-slow: spin 10s linear infinite;
+
+  /* Redefine emerald to gold/brass color shades to apply theme-wide gold styling */
+  --color-emerald-50: #faf6ed;
+  --color-emerald-100: #f3e9d5;
+  --color-emerald-200: #e6d4af;
+  --color-emerald-300: #d3ba83;
+  --color-emerald-400: #c5a059; /* Central Gold Accent #c5a059 */
+  --color-emerald-500: #b58d45;
+  --color-emerald-600: #997334;
+  --color-emerald-700: #7a5a27;
+  --color-emerald-800: #5c431f;
+  --color-emerald-900: #423018;
+  --color-emerald-950: #261b0d;
+
+  /* Redefine teal to deeper brass colors to create gorgeous dual gold-brass gradients */
+  --color-teal-50: #faf6ed;
+  --color-teal-100: #f3e9d5;
+  --color-teal-200: #e6d4af;
+  --color-teal-300: #d3ba83;
+  --color-teal-400: #b58d45;
+  --color-teal-500: #997334;
+  --color-teal-600: #7a5a27;
+  --color-teal-700: #5c431f; /* Rich dark brass */
+  --color-teal-800: #423018;
+  --color-teal-900: #261b0d;
+  --color-teal-950: #1a1208;
+
+  /* Redefine zinc colors to the ultra-premium Sophisticated Dark palette */
+  --color-zinc-950: #050505; /* Deep base dark background */
+  --color-zinc-900: #0a0a0a; /* Premium container/sidebar/header/footer background */
+  --color-zinc-800: #121212; /* Mid-tone panels and alerts */
+  --color-zinc-700: #1a1a1a; /* Subtle dividers and input fields */
+  --color-zinc-600: #2a2a2a; /* Borders and high-contrast dividing lines */
+  --color-zinc-500: #666666; /* Subtitle/secondary text */
+  --color-zinc-400: #a3a3a3; /* Primary body copy */
+  --color-zinc-300: #cccccc;
+  --color-zinc-200: #e5e5e5;
+  --color-zinc-100: #f5f5f5;
+  --color-zinc-50: #fafafa;
+}
+
+/* Custom Scrollbar hides for beautiful horizontal swipe menus */
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+/* Smooth custom range inputs */
+input[type="range"] {
+  outline: none;
+}
+
+/* Fluid transition utilities */
+body {
+  transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+  background-color: #050505;
+  color: #e0e0e0;
+}
+
+/* Elegant Selection Styling */
+::selection {
+  background-color: rgba(197, 160, 89, 0.25);
+  color: #ffffff;
+}
+
+/* Dark mode manual fallback constraints if class is mounted */
+html.dark {
+  color-scheme: dark;
+}
